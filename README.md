@@ -119,6 +119,17 @@ Esta herramienta está diseñada para fines de investigación y educativos. Su u
 
 -----
 
+## 🗺️ Hoja de Ruta de Madurez Tecnológica (TRL 4 -> TRL 9)
+
+Estado actual: **TRL 4** (orquestación de interfaces virtuales `veth` efímeras con identidades MAC/IP dinámicas y modos Clásico/Ciclos validados en laboratorio Linux).
+
+- [x] **TRL 4 — Validación de componentes en laboratorio:** Creación/limpieza de pares `veth`, aleatorización de MAC/IP, ejecución en modo simultáneo (`classic`) y secuencial (`cycles`), e informes de RTT y tasa de éxito.
+- [ ] **TRL 5 — Validación en topologías de red segmentadas:** Pruebas controladas contra firewalls/IDS reales (Suricata, Zeek, nftables) y soporte completo para IPv6, DHCP dinámico y aislamiento mediante *Linux Network Namespaces* (`ip netns`) para evitar fugas de tabla de enrutamiento.
+- [ ] **TRL 6 — Prototipo modular de auditoría multi-protocolo:** Extender el motor más allá de ICMP (`ping`) soportando sondas TCP/UDP personalizadas, perfiles de *jitter* temporal entre ciclos y exportación estructurada en JSON/PCAP.
+- [ ] **TRL 7 — Piloto en ejercicios Red Team / Purple Team:** Validación en laboratorio empresarial aislado evaluando capacidades de detección de telemetría EDR/NDR ante rotación de identidades de capa 2 y capa 3.
+- [ ] **TRL 8 — Herramienta calificada y empaquetada:** Manejo estricto de señales (`SIGINT`/`SIGTERM`) garantizando limpieza atómica de interfaces virtuales ante fallos, tests automatizados en contenedores privilegiados y empaquetado CLI (`pipx` / binario standalone).
+- [ ] **TRL 9 — Operación estándar en auditorías profesionales:** Herramienta consolidada en flujos de pentesting autorizado y validación continua de controles de seguridad perimetral.
+
 ## 🤝 Contribuciones
 
 Las contribuciones son bienvenidas. Si tienes ideas para mejorar la herramienta, no dudes en abrir un *issue* o enviar un *pull request*.
