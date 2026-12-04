@@ -23,8 +23,8 @@ La herramienta ofrece dos modos principales de operación:
 
 1.  Clona este repositorio en tu máquina:
     ```bash
-    git clone [https://github.com/tu-usuario/Kelpie-Ghost.git](https://github.com/tu-usuario/Kelpie-Ghost.git)
-    cd Kelpie-Ghost
+    git clone https://github.com/srwangcr/-KELPIE-GHOST.git
+    cd -- -KELPIE-GHOST
     ```
 
 2.  Instala las dependencias de Python usando `pip`:
@@ -36,11 +36,11 @@ La herramienta ofrece dos modos principales de operación:
 
 El archivo de requisitos se encuentra en el repositorio y contiene las bibliotecas necesarias.
 
-````
+```
 
 scapy
 
-````
+```
 
 ---
 
@@ -57,7 +57,7 @@ Este modo es ideal para escanear varios objetivos desde diferentes interfaces al
 Abre el menú y configura el escaneo paso a paso.
 ```bash
 sudo python3 kelpie-ghost.py
-````
+```
 
 #### Opciones de Línea de Comandos
 
